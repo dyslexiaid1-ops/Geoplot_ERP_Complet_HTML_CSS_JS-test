@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GEOPLOT ERP — Gestion intégrée</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-mark">G</div>
+        <div><strong>GEOPLOT</strong><span>ERP MANAGEMENT</span></div>
+      </div>
+      <div class="workspace-label">ESPACE DE TRAVAIL</div>
+      <nav class="nav-menu">
+        <button class="nav-link active" data-page="dashboard"><span class="nav-icon">▦</span> Tableau de bord</button>
+        <div class="nav-section">GESTION FLOTTE</div>
+        <button class="nav-link" data-page="vehicles"><span class="nav-icon">🚛</span> Parc automobile <span class="nav-count">115</span></button>
+        <button class="nav-link" data-page="movements"><span class="nav-icon">↗</span> Mouvements & transport</button>
+        <button class="nav-link" data-page="maintenance"><span class="nav-icon">🔧</span> Maintenance</button>
+        <button class="nav-link" data-page="fuel"><span class="nav-icon">⛽</span> Consommation gasoil</button>
+        <button class="nav-link" data-page="tires"><span class="nav-icon">◉</span> Pneumatiques</button>
+        <div class="nav-section">GESTION FINANCIÈRE</div>
+        <button class="nav-link" data-page="expenses"><span class="nav-icon">◫</span> Dépenses</button>
+        <button class="nav-link" data-page="profit"><span class="nav-icon">📈</span> Rentabilité camions</button>
+        <div class="nav-section">GESTION CLIENTS & CONTENEURS</div>
+        <button class="nav-link" data-page="clients"><span class="nav-icon">♙</span> Gestion des clients</button>
+        <button class="nav-link" data-page="containers"><span class="nav-icon">▣</span> Conteneurs</button>
+        <button class="nav-link" data-page="warehouse"><span class="nav-icon">▤</span> Stock en magasin</button>
+        <button class="nav-link" data-page="containerMoves"><span class="nav-icon">⇄</span> Mouvements conteneurs</button>
+        <div class="nav-section">ADMINISTRATION</div>
+        <button class="nav-link" data-page="users"><span class="nav-icon">♙</span> Utilisateurs & rôles</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="help-card"><div class="help-icon">?</div><div><b>Besoin d'aide ?</b><span>Consulter le guide ERP</span></div></div>
+        <div class="profile"><div class="avatar">MA</div><div><b>Administrateur</b><span>Gestionnaire système</span></div><span class="dots">•••</span></div>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu">☰</button>
+        <div class="breadcrumb">Espace de travail <span>/</span> <b id="breadcrumbTitle">Tableau de bord</b></div>
+        <div class="top-actions">
+          <div class="date-chip">◷ <span>Décembre 2026</span></div>
+          <button class="icon-button" title="Notifications">♧<i></i></button>
+          <div class="top-avatar">MA</div>
+        </div>
+      </header>
+
+      <section class="page-content">
+        <div class="page-heading">
+          <div><div class="eyebrow">VUE GÉNÉRALE</div><h1 id="pageTitle">Tableau de bord</h1><p id="pageSubtitle">Pilotez votre flotte et suivez les performances de votre activité.</p></div>
+          <div class="heading-actions"><button class="btn btn-light" id="exportBtn">⇩ Exporter</button><button class="btn btn-primary" id="quickAdd">＋ Nouvelle opération</button></div>
+        </div>
+
+        <div id="dashboardPage" class="page-view">
+          <div class="welcome-strip"><div><b>Bonjour, Administrateur 👋</b><p>Voici un aperçu de l'activité de votre parc automobile.</p></div><div class="welcome-date">Données de référence : Octobre 2026</div></div>
+          <div class="stats-grid">
+            <article class="stat-card"><div class="stat-top"><span>Véhicules enregistrés</span><span class="stat-icon blue">🚛</span></div><div class="stat-value">115</div><div class="stat-foot"><span class="positive">54 camions</span><span>· 54 remorques · 7 machines</span></div></article>
+            <article class="stat-card"><div class="stat-top"><span>Coût gasoil</span><span class="stat-icon orange">⛽</span></div><div class="stat-value">363 028 <small>TND</small></div><div class="stat-foot">Total indiqué dans le tableau Excel</div></article>
+            <article class="stat-card"><div class="stat-top"><span>Entretien & réparations</span><span class="stat-icon violet">🔧</span></div><div class="stat-value">21 894 <small>TND</small></div><div class="stat-foot">Dépenses enregistrées</div></article>
+            <article class="stat-card"><div class="stat-top"><span>Achats & consommables</span><span class="stat-icon green">📦</span></div><div class="stat-value">21 833 <small>TND</small></div><div class="stat-foot">Pièces + consommables</div></article>
+          </div>
+
+          <div class="content-grid">
+            <article class="panel chart-panel">
+              <div class="panel-heading"><div><h2>Répartition des coûts</h2><p>Principaux postes de dépenses · données Excel</p></div><span class="period-tag">Vue globale</span></div>
+              <div class="cost-chart">
+                <div class="donut-wrap"><div class="donut"><div><strong>641K</strong><span>TND environ</span></div></div></div>
+                <div class="legend">
+                  <div><i class="dot dot-blue"></i><span>Gasoil</span><b>363 029 TND</b></div>
+                  <div><i class="dot dot-orange"></i><span>Dépenses fixes</span><b>125 030 TND</b></div>
+                  <div><i class="dot dot-purple"></i><span>Pneumatiques</span><b>109 148 TND</b></div>
+                  <div><i class="dot dot-green"></i><span>Consommables</span><b>14 864 TND</b></div>
+                  <div><i class="dot dot-gray"></i><span>Entretien</span><b>21 895 TND</b></div>
+                  <div><i class="dot dot-purple"></i><span>Achats pièces</span><b>6 969 TND</b></div>
+                </div>
+              </div>
+              <div class="chart-note">* Les montants sont repris des totaux affichés dans le classeur fourni. Ils peuvent couvrir des périodes différentes.</div>
+            </article>
+            <article class="panel">
+              <div class="panel-heading"><div><h2>Actions rapides</h2><p>Accès direct aux opérations courantes</p></div></div>
+              <div class="quick-actions">
+                <button data-go="vehicles"><span class="qa-icon blue">🚛</span><span><b>Ajouter un véhicule</b><small>Enregistrer un camion ou une remorque</small></span><em>›</em></button>
+                <button data-go="movements"><span class="qa-icon green">↗</span><span><b>Enregistrer un mouvement</b><small>Départ, destination et client</small></span><em>›</em></button>
+                <button data-go="maintenance"><span class="qa-icon orange">🔧</span><span><b>Déclarer un entretien</b><small>Suivre une intervention</small></span><em>›</em></button>
+                <button data-go="profit"><span class="qa-icon violet">📊</span><span><b>Voir la rentabilité</b><small>Comparer revenus et charges</small></span><em>›</em></button>
+              </div>
+            </article>
+          </div>
+
+          <article class="panel table-panel">
+            <div class="panel-heading"><div><h2>Rentabilité par camion</h2><p>Extrait de l'analyse mensuelle · Octobre 2026</p></div><button class="text-button" data-go="profit">Voir l'analyse complète →</button></div>
+            <div class="table-scroll"><table><thead><tr><th>Matricule</th><th>Mouvements</th><th>Chiffre d'affaires</th><th>Total charges</th><th>Résultat</th><th>Marge</th><th>Statut</th></tr></thead><tbody id="profitPreview"></tbody></table></div>
+          </article>
+        </div>
+
+        <div id="modulePage" class="page-view hidden">
+          <div class="module-toolbar"><div class="search-box">⌕ <input id="searchInput" placeholder="Rechercher..." /></div><div class="toolbar-right"><select id="filterSelect"><option value="all">Tous les éléments</option></select><button class="btn btn-primary" id="addRecord">＋ Ajouter</button></div></div>
+          <article class="panel table-panel">
+            <div class="panel-heading"><div><h2 id="tableTitle">Liste</h2><p id="tableDescription">Consultez et gérez les informations.</p></div><span class="period-tag">Données de démonstration</span></div>
+            <div class="table-scroll"><table><thead id="moduleHead"></thead><tbody id="moduleBody"></tbody></table></div>
+            <div class="table-footer"><span id="rowCount">0 élément</span><span>Prototype interactif · données d'exemple</span></div>
+          </article>
+          <div class="module-info" id="moduleInfo"></div>
+        </div>
+
+        <div id="customPage" class="page-view hidden">
+          <div class="custom-heading"><div><div class="eyebrow">GESTION LOGISTIQUE</div><h2 id="customTitle">Gestion des clients</h2><p id="customSubtitle">Gérez les clients et consultez leurs opérations.</p></div><button class="btn btn-primary" id="customAdd">＋ Ajouter</button></div>
+          <div id="customContent"></div>
+        </div>
+      </section>
+      <footer class="footer">GEOPLOT ERP <span>·</span> Prototype de présentation — version démo</footer>
+    </main>
+  </div>
+
+  <div class="modal-backdrop hidden" id="modal">
+    <div class="modal">
+      <div class="modal-head"><div><span class="eyebrow">NOUVELLE SAISIE</span><h2 id="modalTitle">Ajouter un élément</h2></div><button class="close-modal" id="closeModal">×</button></div>
+      <form id="recordForm"><div id="formFields" class="form-grid"></div><div class="modal-actions"><button type="button" class="btn btn-light" id="cancelModal">Annuler</button><button type="submit" class="btn btn-primary">Enregistrer</button></div></form>
+    </div>
+  </div>
+
+  <div class="modal-backdrop hidden" id="customModal">
+    <div class="modal custom-modal">
+      <div class="modal-head"><div><span class="eyebrow">NOUVELLE SAISIE</span><h2 id="customModalTitle">Ajouter</h2></div><button class="close-modal" id="customClose">×</button></div>
+      <form id="customForm"><div id="customFormFields" class="form-grid"></div><div class="modal-actions"><button type="button" class="btn btn-light" id="customCancel">Annuler</button><button type="submit" class="btn btn-primary">Enregistrer</button></div></form>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
